@@ -1,0 +1,8 @@
+node_modules/
+# The gold-rate value is runtime data; keep the live value out of git.
+data/
+
+# Secrets — never commit (keep .env.example committed)
+.env
+.env.*
+!.env.example
